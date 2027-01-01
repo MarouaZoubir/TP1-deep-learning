@@ -1,0 +1,21 @@
+# Données et artefacts
+data/
+data_r4/
+checkpoints/
+runs/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+
+# Environnements
+.venv/
+venv/
+.env
+
+# Divers
+.DS_Store
+pip_check_avant.txt
