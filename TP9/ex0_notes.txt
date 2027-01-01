@@ -1,0 +1,16 @@
+Exercice 0 — Environnement validé
+Python : 3.10.21
+PyTorch : 2.14.0+cu130
+CUDA : 13.0
+NumPy : 2.2.6
+Pandas : 2.3.3
+Matplotlib : 3.10.9
+TensorBoard : 2.20.0
+Transformers : 5.20.2
+Chronos : 2.3.2
+GPU : NVIDIA L4 — 23.7 Go
+Données : OK
+Cache HF hors ligne : OK
+Chronos-2-small : chargement OK
+Prédiction sinusoïde : MAE médiane = 0.017
+Temps prédiction CPU : 1678 ms
